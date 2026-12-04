@@ -1,0 +1,472 @@
+/* Extracted Modular Styles: Monthly Trading Calendar (.mcal-*) */
+
+/* Monthly Trading Calendar (Compact 8-Column SUN-SAT + WEEK Layout) */
+.mcal-card {
+  background: linear-gradient(180deg, rgba(13, 21, 38, 0.96) 0%, rgba(9, 15, 31, 0.98) 100%);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 14px;
+  padding: 16px 20px;
+  box-shadow: 0 14px 32px rgba(2, 6, 23, 0.3);
+  color: #f1f5f9;
+}
+
+.mcal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 10px;
+}
+
+.mcal-header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.mcal-title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.mcal-chevron-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: rgba(15, 23, 42, 0.78);
+  color: #cbd5e1;
+  font-size: 1rem;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.mcal-chevron-btn:hover {
+  background: rgba(30, 41, 59, 0.9);
+  border-color: rgba(139, 92, 246, 0.55);
+  color: #ffffff;
+}
+
+.mcal-heading {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: #f8fafc;
+  letter-spacing: -0.01em;
+}
+
+.mcal-selectors {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.mcal-select {
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 7px;
+  color: #e2e8f0;
+  font-size: 0.76rem;
+  font-weight: 500;
+  padding: 0.2rem 0.5rem;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.mcal-select:hover,
+.mcal-select:focus {
+  border-color: rgba(139, 92, 246, 0.6);
+}
+
+.mcal-header-right {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.mcal-kpi {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.08rem;
+}
+
+.mcal-kpi-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.mcal-kpi-value {
+  font-size: 1.05rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #f8fafc;
+}
+
+.mcal-kpi-value.pos {
+  color: #34d399;
+}
+
+.mcal-kpi-value.neg {
+  color: #f87171;
+}
+
+.mcal-save-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.34rem 0.7rem;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: rgba(15, 23, 42, 0.85);
+  color: #e2e8f0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+
+.mcal-save-btn:hover:not(:disabled) {
+  border-color: rgba(139, 92, 246, 0.55);
+  background: rgba(30, 41, 59, 0.9);
+}
+
+.mcal-save-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* "SHOW:" 4 Metric Toggle Pills */
+.mcal-show-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 10px;
+}
+
+.mcal-show-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-right: 0.1rem;
+}
+
+.mcal-show-pill {
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: rgba(15, 23, 42, 0.65);
+  color: #94a3b8;
+  font-size: 0.73rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s, background-color 0.15s, box-shadow 0.15s, color 0.15s;
+}
+
+.mcal-show-pill:hover {
+  border-color: rgba(139, 92, 246, 0.45);
+  color: #e2e8f0;
+}
+
+.mcal-show-pill.active {
+  border-color: rgba(139, 92, 246, 0.78);
+  background: rgba(139, 92, 246, 0.16);
+  color: #f3e8ff;
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.24);
+}
+
+/* Compact 8-Column Grid (SUN..SAT + WEEK) */
+.mcal-scroll-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.mcal-grid-8 {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr)) 92px;
+  gap: 6px;
+  min-width: 680px;
+}
+
+.mcal-row-contents {
+  display: contents;
+}
+
+.mcal-col-hdr {
+  text-align: center;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+  padding: 2px 0;
+}
+
+.mcal-col-hdr.week {
+  color: #a78bfa;
+}
+
+.mcal-day-cell {
+  min-height: 68px;
+  max-height: 74px;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.08);
+  background: rgba(15, 20, 32, 0.6);
+  padding: 6px 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  text-align: left;
+  color: #e2e8f0;
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color 0.15s, background-color 0.15s, box-shadow 0.15s;
+}
+
+.mcal-day-cell:hover {
+  border-color: rgba(148, 163, 184, 0.28);
+  background: rgba(23, 31, 48, 0.78);
+}
+
+.mcal-day-cell.out-of-month {
+  visibility: hidden;
+  pointer-events: none;
+  border: none;
+  background: transparent;
+}
+
+.mcal-day-cell.win {
+  background: linear-gradient(180deg, rgba(16, 185, 129, 0.22) 0%, rgba(16, 185, 129, 0.14) 100%);
+  border: 1px solid rgba(16, 185, 129, 0.65);
+}
+
+.mcal-day-cell.win:hover {
+  background: linear-gradient(180deg, rgba(16, 185, 129, 0.28) 0%, rgba(16, 185, 129, 0.18) 100%);
+  border-color: rgba(16, 185, 129, 0.85);
+}
+
+.mcal-day-cell.loss {
+  background: linear-gradient(180deg, rgba(239, 68, 68, 0.22) 0%, rgba(239, 68, 68, 0.14) 100%);
+  border: 1px solid rgba(239, 68, 68, 0.65);
+}
+
+.mcal-day-cell.loss:hover {
+  background: linear-gradient(180deg, rgba(239, 68, 68, 0.28) 0%, rgba(239, 68, 68, 0.18) 100%);
+  border-color: rgba(239, 68, 68, 0.85);
+}
+
+.mcal-day-cell.no-trade {
+  background: rgba(56, 189, 248, 0.08);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+.mcal-day-cell.today {
+  border: 1.5px solid #8b5cf6;
+}
+
+.mcal-day-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.mcal-day-num {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  color: #94a3b8;
+}
+
+.mcal-day-cell.today .mcal-day-num {
+  color: #c4b5fd;
+}
+
+.mcal-day-metrics {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.mcal-day-pnl {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #f8fafc;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mcal-day-pnl.pos {
+  color: #34d399;
+}
+
+.mcal-day-pnl.neg {
+  color: #f87171;
+}
+
+.mcal-day-subrow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.mcal-day-wl .w {
+  color: #34d399;
+}
+
+.mcal-day-wl .sep {
+  color: #64748b;
+}
+
+.mcal-day-wl .l {
+  color: #f87171;
+}
+
+.mcal-day-rr {
+  color: #94a3b8;
+}
+
+.mcal-day-rr.pos {
+  color: #34d399;
+}
+
+.mcal-day-rr.neg {
+  color: #f87171;
+}
+
+.mcal-notrade-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.1;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  color: #7dd3fc;
+}
+
+/* Column 8: WEEK Summary Card */
+.mcal-week-cell {
+  min-height: 68px;
+  max-height: 74px;
+  border-radius: 10px;
+  border: 1px solid rgba(139, 92, 246, 0.28);
+  background: rgba(15, 23, 42, 0.78);
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  text-align: center;
+}
+
+.mcal-week-pnl {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #94a3b8;
+}
+
+.mcal-week-pnl.pos {
+  color: #34d399;
+}
+
+.mcal-week-pnl.neg {
+  color: #f87171;
+}
+
+.mcal-week-trades {
+  font-size: 10px;
+  color: #94a3b8;
+  line-height: 1.1;
+}
+
+.mcal-status-box {
+  padding: 2rem 1rem;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px dashed rgba(148, 163, 184, 0.22);
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.mcal-warn-strip {
+  margin-bottom: 0.8rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: 9px;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  background: rgba(245, 158, 11, 0.08);
+  color: #fde68a;
+  font-size: 0.8rem;
+}
+
+.mcal-modal-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding: 0.85rem;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.mcal-modal-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.mcal-journal-box {
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  background: rgba(15, 23, 42, 0.65);
+  padding: 0.8rem 0.95rem;
+  margin-bottom: 0.75rem;
+}
+
+.mcal-journal-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #94a3b8;
+  margin-bottom: 0.4rem;
+}
+
+.mcal-journal-item {
+  font-size: 0.86rem;
+  color: #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.mcal-journal-heading { color: var(--text-muted); }
+.mcal-journal-item { color: var(--text-primary); }
+.mcal-week-cell { background: var(--bg-subtle); border-color: var(--border-hairline); }
+.mcal-week-num, .mcal-week-trades { color: var(--text-muted); }

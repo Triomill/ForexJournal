@@ -1,0 +1,10 @@
+{
+  "name": "forex-journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lightweight local launcher for Forex Journal backend and frontend",
+  "scripts": {
+    "start": "node start.mjs",
+    "dev": "node start.mjs"
+  }
+}

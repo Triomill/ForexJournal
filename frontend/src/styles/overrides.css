@@ -1,0 +1,513 @@
+/* ==========================================================================
+   Unified Design System Overrides for Legacy Component & Modal Classes
+   Removes prototype dark-navy gradients, neon glows, oversized gaps,
+   and hardcoded dark hexes so every surface inherits Obsidian/Stone tokens.
+   ========================================================================== */
+
+/* Modals & Wizards */
+.modal-backdrop {
+  background: var(--backdrop-scrim);
+  z-index: 80;
+}
+
+.modal-panel,
+.wizard-modal {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-popover);
+}
+
+.wizard-title {
+  color: var(--text-primary);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.wizard-subtitle {
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+}
+
+.wizard-close-btn {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+}
+
+.wizard-close-btn:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.wizard-mode-switcher,
+.wizard-review-card,
+.wizard-field-input,
+.wizard-select,
+.wizard-textarea,
+.wizard-step-tab {
+  background: var(--bg-subtle);
+  border-color: var(--border-hairline);
+  color: var(--text-primary);
+  border-radius: var(--radius-md);
+}
+
+.wizard-mode-btn {
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+}
+
+.wizard-mode-btn.active {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border-color: var(--border-hairline);
+}
+
+/* Monthly Trading Calendar (.mcal-*) */
+.mcal-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  padding: 16px 18px;
+  box-shadow: none;
+  color: var(--text-primary);
+}
+
+.mcal-heading {
+  color: var(--text-primary);
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+
+.mcal-chevron-btn,
+.mcal-select,
+.mcal-save-btn,
+.mcal-show-pill {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+}
+
+.mcal-chevron-btn:hover,
+.mcal-select:hover,
+.mcal-save-btn:hover:not(:disabled),
+.mcal-show-pill:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.mcal-show-pill.active {
+  background: var(--accent-primary-soft);
+  border-color: var(--accent-primary-border);
+  color: var(--accent-primary);
+  box-shadow: none;
+}
+
+.mcal-kpi-label,
+.mcal-show-label,
+.mcal-weekday-head {
+  color: var(--text-muted);
+}
+
+.mcal-kpi-value {
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+}
+
+.mcal-kpi-value.pos {
+  color: var(--signal-profit-text);
+}
+
+.mcal-kpi-value.neg {
+  color: var(--signal-loss-text);
+}
+
+.mcal-day-cell,
+.mcal-week-cell {
+  background: var(--bg-subtle);
+  border-color: var(--border-hairline);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+}
+
+.mcal-day-cell.empty {
+  background: transparent;
+  border-color: var(--border-subtle);
+}
+
+.mcal-day-cell.profit {
+  background: var(--signal-profit-soft);
+  border-color: var(--signal-profit-border);
+}
+
+.mcal-day-cell.loss {
+  background: var(--signal-loss-soft);
+  border-color: var(--signal-loss-border);
+}
+
+.mcal-day-num {
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+}
+
+.mcal-day-pnl.pos,
+.mcal-week-pnl.pos {
+  color: var(--signal-profit-text);
+}
+
+.mcal-day-pnl.neg,
+.mcal-week-pnl.neg {
+  color: var(--signal-loss-text);
+}
+
+/* Remove Decorative Radial Corner Blobs & Excessive Spacing Across Hubs */
+.an-kpi-card,
+.an-kpi-card.accent-sky,
+.an-kpi-card.accent-emerald,
+.an-kpi-card.accent-violet,
+.an-kpi-card.accent-amber,
+.prop-kpi-card,
+.live-kpi-card,
+.bt-kpi-card,
+.ach-banner-card {
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border-hairline);
+  border-top-width: 2px;
+  border-radius: var(--radius-lg) !important;
+  box-shadow: none !important;
+}
+
+.an-kpi-card:hover {
+  transform: none;
+  border-color: var(--border-strong);
+}
+
+.an-secondary-strip,
+.an-section-gap,
+.prop-section-gap,
+.live-section-gap {
+  margin-bottom: 16px !important;
+}
+
+/* Sharp Badges Globally */
+.badge {
+  border-radius: var(--radius-sm);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  border: 1px solid var(--border-hairline);
+}
+
+.badge-success,
+.badge-profit {
+  background: var(--signal-profit-soft);
+  border-color: var(--signal-profit-border);
+  color: var(--signal-profit-text);
+}
+
+.badge-danger,
+.badge-loss {
+  background: var(--signal-loss-soft);
+  border-color: var(--signal-loss-border);
+  color: var(--signal-loss-text);
+}
+
+.badge-warning,
+.badge-gold {
+  background: var(--signal-caution-soft);
+  border-color: var(--signal-caution-border);
+  color: var(--signal-caution-text);
+}
+
+.badge-info {
+  background: var(--accent-primary-soft);
+  border-color: var(--accent-primary-border);
+  color: var(--accent-primary);
+}
+
+.badge-muted {
+  background: var(--bg-subtle);
+  border-color: var(--border-hairline);
+  color: var(--text-secondary);
+}
+
+/* Data Tables & Inputs inside Forms/Modals */
+.data-table th {
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-size: 0.6875rem;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.data-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.data-table tbody tr:hover {
+  background: var(--bg-hover);
+}
+
+input[type='text'],
+input[type='number'],
+input[type='email'],
+input[type='password'],
+input[type='date'],
+input[type='search'],
+select,
+textarea {
+  border-radius: var(--radius-md);
+  border-color: var(--border-hairline);
+}
+
+/* Screenshot Lightbox Clean Backdrop */
+.ticket-lightbox {
+  z-index: 100;
+  background: rgba(6, 8, 11, 0.88);
+}
+
+/* Landing Page & Playbook / Backtest / Prop / Live Desk Clean Neutrality */
+.landing-page {
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+}
+
+.landing-glass-nav {
+  background: var(--bg-rail);
+  border-bottom: 1px solid var(--border-hairline);
+  backdrop-filter: none;
+}
+
+.landing-hero,
+.landing-grid-bg {
+  background: var(--bg-canvas);
+  background-image: none;
+}
+
+.landing-preview-card,
+.preview-kpi,
+.preview-chart-box,
+.playbook-card,
+.playbook-spotlight-card,
+.playbook-empty,
+.bt-session-card,
+.prop-account-card,
+.live-account-card,
+.settings-nav-card,
+.settings-section-card {
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border-hairline) !important;
+  border-radius: var(--radius-lg) !important;
+  box-shadow: none !important;
+}
+
+.playbook-card:hover,
+.bt-session-card:hover,
+.prop-account-card:hover,
+.live-account-card:hover {
+  border-color: var(--border-strong) !important;
+  transform: none !important;
+}
+
+.btn-gold {
+  background: var(--signal-caution-soft);
+  border: 1px solid var(--signal-caution-border);
+  color: var(--signal-caution-text);
+}
+
+.btn-gold:hover:not(:disabled) {
+  background: var(--signal-caution);
+  color: #0b0d10;
+}
+
+.brand-mark {
+  border-radius: var(--radius-md);
+  background: var(--text-primary);
+  color: var(--text-inverse);
+  font-family: var(--font-mono);
+}
+
+/* Ensure DailyJournalPage / ReportsPage / SettingsPage select & input contrast */
+.input,
+.select,
+.textarea {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+  border-color: var(--accent-primary);
+  outline: none;
+}
+
+.tabs-bar,
+.playbook-status-pills,
+.an-tabs-bar,
+.prop-tabs-bar,
+.live-tabs-bar {
+  border-radius: var(--radius-md);
+}
+
+.tab-btn,
+.playbook-status-pill {
+  border-radius: var(--radius-sm);
+}
+
+.tab-btn.active,
+.playbook-status-pill.active {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border-color: var(--border-hairline);
+  box-shadow: none;
+}
+
+/* Calendar Exact Class Overrides for Crisp Neutrality & Zero Horizontal Scroll */
+.mcal-grid-8 {
+  grid-template-columns: repeat(7, minmax(0, 1fr)) 78px !important;
+  gap: 5px !important;
+  min-width: 520px !important;
+}
+
+.mcal-col-hdr {
+  color: var(--text-muted) !important;
+}
+
+.mcal-col-hdr.week {
+  color: var(--accent-primary) !important;
+}
+
+.mcal-day-cell {
+  min-height: 64px !important;
+  max-height: none !important;
+  border-radius: var(--radius-md) !important;
+  border: 1px solid var(--border-hairline) !important;
+  background: var(--bg-subtle) !important;
+  color: var(--text-primary) !important;
+  padding: 5px 7px !important;
+}
+
+.mcal-day-cell:hover {
+  border-color: var(--border-strong) !important;
+  background: var(--bg-hover) !important;
+}
+
+.mcal-day-cell.win {
+  background: var(--signal-profit-soft) !important;
+  border: 1px solid var(--signal-profit-border) !important;
+}
+
+.mcal-day-cell.win:hover {
+  background: var(--signal-profit-soft) !important;
+  border-color: var(--signal-profit) !important;
+}
+
+.mcal-day-cell.loss {
+  background: var(--signal-loss-soft) !important;
+  border: 1px solid var(--signal-loss-border) !important;
+}
+
+.mcal-day-cell.loss:hover {
+  background: var(--signal-loss-soft) !important;
+  border-color: var(--signal-loss) !important;
+}
+
+.mcal-day-cell.no-trade {
+  background: var(--accent-primary-soft) !important;
+  border: 1px solid var(--accent-primary-border) !important;
+}
+
+.mcal-day-cell.today {
+  border: 1.5px solid var(--accent-primary) !important;
+}
+
+.mcal-day-cell.today .mcal-day-num {
+  color: var(--accent-primary) !important;
+}
+
+.mcal-day-pnl {
+  color: var(--text-primary) !important;
+  font-family: var(--font-mono);
+  font-size: 12px !important;
+}
+
+.mcal-day-pnl.pos {
+  color: var(--signal-profit-text) !important;
+}
+
+.mcal-day-pnl.neg {
+  color: var(--signal-loss-text) !important;
+}
+
+/* Settings, Achievements, Backtest Matrices & Landing Neutrality */
+.settings-card,
+.settings-nav-item,
+.settings-theme-card,
+.bt-matrix-card,
+.bt-grade-cell,
+.ach-card,
+.comparison-card,
+.free-forever-banner,
+.faq-item {
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border-hairline) !important;
+  border-radius: var(--radius-lg) !important;
+  box-shadow: none !important;
+}
+
+.settings-theme-card.active,
+.settings-nav-item.active {
+  border-color: var(--accent-primary) !important;
+  background: var(--accent-primary-soft) !important;
+}
+
+.landing-section-alt {
+  background: var(--bg-rail) !important;
+  border-top: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.an-unit-toggle {
+  background: var(--bg-subtle) !important;
+  border: 1px solid var(--border-hairline) !important;
+  border-radius: var(--radius-md) !important;
+  padding: 2px !important;
+}
+
+.an-unit-btn {
+  border-radius: var(--radius-sm) !important;
+  color: var(--text-secondary) !important;
+}
+
+.an-unit-btn.active {
+  background: var(--bg-surface) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-hairline) !important;
+  box-shadow: none !important;
+}
+
+.bt-workspace-subtabs {
+  background: var(--bg-subtle) !important;
+  border: 1px solid var(--border-hairline) !important;
+  border-radius: var(--radius-md) !important;
+  padding: 3px !important;
+}
+
+.bt-subtab-btn {
+  border-radius: var(--radius-sm) !important;
+}
+
+.bt-subtab-btn.active {
+  background: var(--bg-surface) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-hairline) !important;
+  box-shadow: none !important;
+}

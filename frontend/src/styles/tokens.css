@@ -1,0 +1,321 @@
+/* ==========================================================================
+   Meridian Atelier Design Tokens
+   Light-First Daylight Editorial (Default) + Midnight Ledger (Dark)
+   ========================================================================== */
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Core Neutral Surfaces — Warm Alabaster, Crisp Porcelain & Travertine */
+  --bg-canvas: #faf8f3;
+  --bg-rail: #f2ede2;
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #f5f1e8;
+  --bg-subtle: #ede7da;
+  --bg-hover: #e5decb;
+  --bg-active: #dcd2bc;
+  --bg-editorial-warm: #f7f1e4;
+  --bg-inset: #eee8db;
+
+  /* Color-Blocked Editorial Zones (Safe contrast surfaces inside Light Mode) */
+  --zone-navy-bg: #142038;
+  --zone-navy-surface: #1b2b4a;
+  --zone-navy-border: rgba(255, 255, 255, 0.14);
+  --zone-navy-text: #faf8f3;
+  --zone-navy-muted: #b6c2d6;
+  --zone-sage-bg: #edf3ee;
+  --zone-sage-border: rgba(13, 138, 95, 0.18);
+  --zone-blueprint-bg: #eff6f8;
+  --zone-blueprint-border: rgba(14, 116, 144, 0.18);
+  --zone-vellum-bg: #f7f0e2;
+  --zone-vellum-border: rgba(180, 83, 9, 0.16);
+  --zone-slate-bg: #f1f4f9;
+  --zone-slate-border: rgba(36, 88, 211, 0.16);
+  --zone-ivory-bg: #f7f5fc;
+  --zone-ivory-border: rgba(109, 74, 255, 0.16);
+
+  /* Hairlines & Structural Rims */
+  --border-hairline: rgba(18, 23, 34, 0.1);
+  --border-strong: rgba(18, 23, 34, 0.2);
+  --border-subtle: rgba(18, 23, 34, 0.055);
+  --surface-rim: 0 1px 2px rgba(18, 23, 34, 0.04), 0 0 0 1px rgba(18, 23, 34, 0.02);
+  --grid-line: rgba(20, 32, 56, 0.055);
+
+  /* Text Hierarchy */
+  --text-primary: #121722;
+  --text-secondary: #464e5f;
+  --text-muted: #6c7487;
+  --text-inverse: #faf8f3;
+
+  /* Brand & Interactive Focus */
+  --brand-navy: #142038;
+  --accent-primary: #2458d3;
+  --accent-primary-hover: #1b45ad;
+  --accent-primary-soft: rgba(36, 88, 211, 0.09);
+  --accent-primary-border: rgba(36, 88, 211, 0.26);
+
+  --accent-terracotta: #c85a17;
+  --accent-terracotta-soft: rgba(200, 90, 23, 0.1);
+  --accent-terracotta-border: rgba(200, 90, 23, 0.26);
+
+  /* Module Semantic Registers (Distinct Identities per Product Area) */
+  --mod-analytics: #4f46e5;
+  --mod-analytics-soft: rgba(79, 70, 229, 0.09);
+  --mod-analytics-border: rgba(79, 70, 229, 0.24);
+
+  --mod-journal: #b85d19;
+  --mod-journal-soft: rgba(184, 93, 25, 0.1);
+  --mod-journal-border: rgba(184, 93, 25, 0.25);
+
+  --mod-strategy: #6d4aff;
+  --mod-strategy-soft: rgba(109, 74, 255, 0.09);
+  --mod-strategy-border: rgba(109, 74, 255, 0.24);
+
+  --mod-lab: #0e7490;
+  --mod-lab-soft: rgba(14, 116, 144, 0.09);
+  --mod-lab-border: rgba(14, 116, 144, 0.24);
+
+  --mod-prop: #b45309;
+  --mod-prop-soft: rgba(180, 83, 9, 0.1);
+  --mod-prop-border: rgba(180, 83, 9, 0.26);
+
+  --mod-capital: #0b6b4c;
+  --mod-capital-soft: rgba(11, 107, 76, 0.09);
+  --mod-capital-border: rgba(11, 107, 76, 0.24);
+
+  --mod-vault: #9f3a5b;
+  --mod-vault-soft: rgba(159, 58, 91, 0.09);
+  --mod-vault-border: rgba(159, 58, 91, 0.24);
+
+  /* Trading Signal Semantics */
+  --signal-profit: #0d8a5f;
+  --signal-profit-text: #0a6b4a;
+  --signal-profit-soft: rgba(13, 138, 95, 0.1);
+  --signal-profit-border: rgba(13, 138, 95, 0.26);
+
+  --signal-loss: #d1344b;
+  --signal-loss-text: #b42338;
+  --signal-loss-soft: rgba(209, 52, 75, 0.09);
+  --signal-loss-border: rgba(209, 52, 75, 0.25);
+
+  --signal-caution: #c96a14;
+  --signal-caution-text: #a55209;
+  --signal-caution-soft: rgba(201, 106, 20, 0.1);
+  --signal-caution-border: rgba(201, 106, 20, 0.26);
+
+  --signal-info: #0e7490;
+  --signal-info-soft: rgba(14, 116, 144, 0.09);
+
+  --signal-missed: #6d4aff;
+  --signal-missed-soft: rgba(109, 74, 255, 0.09);
+  --signal-missed-border: rgba(109, 74, 255, 0.24);
+
+  /* Multi-Hue Chart & Telemetry Palette */
+  --chart-axis: #647084;
+  --chart-axis-line: rgba(18, 23, 34, 0.14);
+  --chart-grid: rgba(18, 23, 34, 0.08);
+  --chart-dot-bg: #ffffff;
+  --chart-donut-stroke: #ffffff;
+  --chart-tooltip-bg: rgba(255, 255, 255, 0.96);
+  --chart-tooltip-border: rgba(18, 23, 34, 0.14);
+  --chart-tooltip-shadow: 0 14px 32px rgba(20, 32, 56, 0.12);
+
+  --series-1: #2458d3;
+  --series-2: #6d4aff;
+  --series-3: #0e8a8d;
+  --series-4: #d97706;
+  --series-5: #d1344b;
+  --series-6: #0d8a5f;
+
+  --session-asia: #d97706;
+  --session-london: #2458d3;
+  --session-ny: #0d8a5f;
+  --session-overlap: #7c3aed;
+
+  /* Elevation & Atmosphere */
+  --shadow-card: 0 1px 3px rgba(20, 32, 56, 0.045), 0 6px 18px rgba(20, 32, 56, 0.03);
+  --shadow-popover: 0 18px 40px rgba(20, 32, 56, 0.13);
+  --shadow-drawer: -10px 0 34px rgba(20, 32, 56, 0.12);
+  --backdrop-scrim: rgba(16, 24, 40, 0.44);
+  --ambient-sapphire: rgba(36, 88, 211, 0.07);
+  --ambient-gold: rgba(200, 90, 23, 0.06);
+
+  /* Editorial + Quant Typography System */
+  --font-editorial: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Geometry */
+  --radius-sm: 6px;
+  --radius-md: 9px;
+  --radius-lg: 13px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+
+  /* Shell Metrics */
+  --rail-width: 242px;
+  --rail-collapsed: 66px;
+  --topbar-height: 58px;
+  --drawer-width: 560px;
+
+  /* Legacy Variable Bridge */
+  --bg: var(--bg-canvas);
+  --bg-elevated: var(--bg-rail);
+  --surface: var(--bg-surface);
+  --surface-hover: var(--bg-hover);
+  --border: var(--border-hairline);
+  --text: var(--text-primary);
+  --text-muted-legacy: var(--text-secondary);
+  --accent: var(--accent-primary);
+  --accent-strong: var(--accent-primary-hover);
+  --accent-soft: var(--accent-primary-soft);
+  --success: var(--signal-profit);
+  --success-soft: var(--signal-profit-soft);
+  --warning: var(--signal-caution);
+  --warning-soft: var(--signal-caution-soft);
+  --danger: var(--signal-loss);
+  --danger-soft: var(--signal-loss-soft);
+  --gold: var(--signal-caution);
+  --gold-soft: var(--signal-caution-soft);
+  --shadow: var(--shadow-card);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Core Neutral Surfaces — Midnight Ledger (Deep Indigo-Slate) */
+  --bg-canvas: #0b101b;
+  --bg-rail: #0f1523;
+  --bg-surface: #141c2c;
+  --bg-surface-alt: #182235;
+  --bg-subtle: #1d283d;
+  --bg-hover: #24324c;
+  --bg-active: #2b3c5b;
+  --bg-editorial-warm: #1a1714;
+  --bg-inset: #080c15;
+
+  /* Color-Blocked Editorial Zones (Dark Calibration) */
+  --zone-navy-bg: #10192b;
+  --zone-navy-surface: #16223a;
+  --zone-navy-border: rgba(148, 163, 184, 0.18);
+  --zone-navy-text: #f4f1ea;
+  --zone-navy-muted: #a3aec2;
+  --zone-sage-bg: #111f1b;
+  --zone-sage-border: rgba(34, 197, 139, 0.22);
+  --zone-blueprint-bg: #0f1d26;
+  --zone-blueprint-border: rgba(34, 211, 238, 0.22);
+  --zone-vellum-bg: #1b1712;
+  --zone-vellum-border: rgba(240, 138, 75, 0.22);
+  --zone-slate-bg: #121a2a;
+  --zone-slate-border: rgba(91, 141, 239, 0.22);
+  --zone-ivory-bg: #171528;
+  --zone-ivory-border: rgba(155, 135, 255, 0.22);
+
+  /* Hairlines & Structural Rims */
+  --border-hairline: rgba(226, 232, 240, 0.09);
+  --border-strong: rgba(226, 232, 240, 0.18);
+  --border-subtle: rgba(226, 232, 240, 0.045);
+  --surface-rim: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --grid-line: rgba(148, 163, 184, 0.07);
+
+  /* Text Hierarchy */
+  --text-primary: #f4f1ea;
+  --text-secondary: #a3aec2;
+  --text-muted: #707d94;
+  --text-inverse: #0b101b;
+
+  /* Brand & Interactive Focus */
+  --brand-navy: #e8edf7;
+  --accent-primary: #5b8def;
+  --accent-primary-hover: #3b74e8;
+  --accent-primary-soft: rgba(91, 141, 239, 0.15);
+  --accent-primary-border: rgba(91, 141, 239, 0.34);
+
+  --accent-terracotta: #f08a4b;
+  --accent-terracotta-soft: rgba(240, 138, 75, 0.14);
+  --accent-terracotta-border: rgba(240, 138, 75, 0.32);
+
+  /* Module Semantic Registers */
+  --mod-analytics: #818cf8;
+  --mod-analytics-soft: rgba(129, 140, 248, 0.14);
+  --mod-analytics-border: rgba(129, 140, 248, 0.3);
+
+  --mod-journal: #f0a45d;
+  --mod-journal-soft: rgba(240, 164, 93, 0.13);
+  --mod-journal-border: rgba(240, 164, 93, 0.3);
+
+  --mod-strategy: #a78bfa;
+  --mod-strategy-soft: rgba(167, 139, 250, 0.14);
+  --mod-strategy-border: rgba(167, 139, 250, 0.3);
+
+  --mod-lab: #22d3ee;
+  --mod-lab-soft: rgba(34, 211, 238, 0.12);
+  --mod-lab-border: rgba(34, 211, 238, 0.3);
+
+  --mod-prop: #f59e0b;
+  --mod-prop-soft: rgba(245, 158, 11, 0.14);
+  --mod-prop-border: rgba(245, 158, 11, 0.32);
+
+  --mod-capital: #22c58b;
+  --mod-capital-soft: rgba(34, 197, 139, 0.13);
+  --mod-capital-border: rgba(34, 197, 139, 0.3);
+
+  --mod-vault: #f472b6;
+  --mod-vault-soft: rgba(244, 114, 182, 0.13);
+  --mod-vault-border: rgba(244, 114, 182, 0.3);
+
+  /* Trading Signal Semantics */
+  --signal-profit: #22c58b;
+  --signal-profit-text: #4adeaa;
+  --signal-profit-soft: rgba(34, 197, 139, 0.14);
+  --signal-profit-border: rgba(34, 197, 139, 0.32);
+
+  --signal-loss: #f05268;
+  --signal-loss-text: #fb7185;
+  --signal-loss-soft: rgba(240, 82, 104, 0.14);
+  --signal-loss-border: rgba(240, 82, 104, 0.32);
+
+  --signal-caution: #f59e0b;
+  --signal-caution-text: #fbbf24;
+  --signal-caution-soft: rgba(245, 158, 11, 0.14);
+  --signal-caution-border: rgba(245, 158, 11, 0.32);
+
+  --signal-info: #38bdf8;
+  --signal-info-soft: rgba(56, 189, 248, 0.14);
+
+  --signal-missed: #a78bfa;
+  --signal-missed-soft: rgba(167, 139, 250, 0.14);
+  --signal-missed-border: rgba(167, 139, 250, 0.3);
+
+  /* Multi-Hue Chart & Telemetry Palette */
+  --chart-axis: #94a3b8;
+  --chart-axis-line: rgba(148, 163, 184, 0.22);
+  --chart-grid: rgba(148, 163, 184, 0.12);
+  --chart-dot-bg: #141c2c;
+  --chart-donut-stroke: #141c2c;
+  --chart-tooltip-bg: rgba(15, 21, 35, 0.96);
+  --chart-tooltip-border: rgba(148, 163, 184, 0.24);
+  --chart-tooltip-shadow: 0 16px 36px rgba(4, 7, 14, 0.56);
+
+  --series-1: #5b8def;
+  --series-2: #a78bfa;
+  --series-3: #22d3ee;
+  --series-4: #f59e0b;
+  --series-5: #fb7185;
+  --series-6: #34d399;
+
+  --session-asia: #f59e0b;
+  --session-london: #5b8def;
+  --session-ny: #34d399;
+  --session-overlap: #a78bfa;
+
+  /* Elevation & Atmosphere */
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-popover: 0 18px 42px rgba(4, 6, 12, 0.58);
+  --shadow-drawer: -12px 0 38px rgba(4, 6, 12, 0.54);
+  --backdrop-scrim: rgba(6, 9, 16, 0.74);
+  --ambient-sapphire: rgba(91, 141, 239, 0.12);
+  --ambient-gold: rgba(240, 138, 75, 0.08);
+}

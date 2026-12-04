@@ -1,0 +1,280 @@
+/* ==========================================================================
+   Atmospheric Textures, Module Zones, Grids & Motion Primitives
+   ========================================================================== */
+
+/* Masked Financial Coordinate Grid */
+.fx-grid-bg {
+  position: relative;
+}
+
+.fx-grid-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 32px 32px;
+  -webkit-mask-image: radial-gradient(ellipse 88% 78% at 50% 25%, #000 35%, transparent 100%);
+  mask-image: radial-gradient(ellipse 88% 78% at 50% 25%, #000 35%, transparent 100%);
+  z-index: 0;
+}
+
+.fx-grid-bg > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Architectural Micro-Dot Matrix (Backtest Lab & Quant Surfaces) */
+.fx-dot-matrix {
+  background-image: radial-gradient(var(--border-hairline) 1.15px, transparent 1.15px);
+  background-size: 18px 18px;
+}
+
+/* Editorial Ruled Ledger Background (Daily Journal & Report Preview) */
+.fx-ruled-paper {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 31px,
+    var(--border-subtle) 31px,
+    var(--border-subtle) 32px
+  );
+}
+
+/* Tactile Architectural Grain Overlay */
+.fx-grain {
+  position: relative;
+}
+
+.fx-grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.022;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.85'/%3E%3C/svg%3E");
+  z-index: 0;
+}
+
+.fx-grain > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Subtle Ambient Horizon Wash */
+.fx-horizon {
+  background-image:
+    radial-gradient(ellipse 68% 48% at 12% -8%, var(--ambient-sapphire), transparent 64%),
+    radial-gradient(ellipse 52% 38% at 90% 10%, var(--ambient-gold), transparent 60%);
+}
+
+/* Specular Rim Elevated Surface */
+.fx-surface-elevated {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--surface-rim);
+}
+
+/* Distinct Color-Blocked Zone Surfaces (Anti-Monotony Module Variations) */
+.fx-zone-obsidian {
+  background: var(--bg-inset);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xl);
+}
+
+.fx-zone-editorial {
+  background: var(--zone-vellum-bg);
+  border: 1px solid var(--zone-vellum-border);
+  border-radius: var(--radius-xl);
+}
+
+.fx-zone-alt {
+  background: var(--bg-surface-alt);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+}
+
+.fx-zone-navy {
+  background: linear-gradient(155deg, var(--zone-navy-bg) 0%, var(--zone-navy-surface) 100%);
+  border: 1px solid var(--zone-navy-border);
+  border-radius: var(--radius-xl);
+  color: var(--zone-navy-text);
+  --text-primary: var(--zone-navy-text);
+  --text-secondary: var(--zone-navy-muted);
+  --text-muted: var(--zone-navy-muted);
+  --border-hairline: rgba(255, 255, 255, 0.14);
+  --border-strong: rgba(255, 255, 255, 0.24);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --bg-surface: rgba(255, 255, 255, 0.06);
+  --bg-subtle: rgba(255, 255, 255, 0.08);
+  --bg-hover: rgba(255, 255, 255, 0.12);
+  --chart-axis: #b6c2d6;
+  --chart-axis-line: rgba(255, 255, 255, 0.18);
+  --chart-grid: rgba(255, 255, 255, 0.09);
+  --chart-dot-bg: #142038;
+  --signal-profit-text: #4adeaa;
+  --signal-loss-text: #fb7185;
+  --signal-caution-text: #fbbf24;
+}
+
+.fx-zone-sage {
+  background: var(--zone-sage-bg);
+  border: 1px solid var(--zone-sage-border);
+  border-radius: var(--radius-xl);
+}
+
+.fx-zone-blueprint {
+  background: var(--zone-blueprint-bg);
+  border: 1px solid var(--zone-blueprint-border);
+  border-radius: var(--radius-xl);
+}
+
+.fx-zone-slate {
+  background: var(--zone-slate-bg);
+  border: 1px solid var(--zone-slate-border);
+  border-radius: var(--radius-xl);
+}
+
+.fx-zone-ivory {
+  background: var(--zone-ivory-bg);
+  border: 1px solid var(--zone-ivory-border);
+  border-radius: var(--radius-xl);
+}
+
+/* Intentional Route & Panel Entrance */
+@keyframes fxFadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fx-route-enter {
+  animation: fxFadeSlideIn 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Module Header Mastheads (Per-Domain Chromatic Personality) */
+.fx-module-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-card);
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.fx-module-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.9;
+  background:
+    linear-gradient(125deg, var(--mod-accent-soft, var(--accent-primary-soft)) 0%, transparent 52%),
+    radial-gradient(ellipse 52% 110% at 96% 8%, var(--mod-accent-soft, var(--accent-primary-soft)), transparent 68%);
+}
+
+.fx-module-banner::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 14px;
+  bottom: 14px;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: var(--mod-accent, var(--accent-primary));
+}
+
+.fx-module-banner > * {
+  position: relative;
+  z-index: 1;
+}
+
+.fx-module-banner.is-analytics {
+  --mod-accent: var(--mod-analytics);
+  --mod-accent-soft: var(--mod-analytics-soft);
+  background: var(--zone-slate-bg);
+  border-color: var(--zone-slate-border);
+}
+
+.fx-module-banner.is-journal {
+  --mod-accent: var(--mod-journal);
+  --mod-accent-soft: var(--mod-journal-soft);
+  background: var(--zone-vellum-bg);
+  border-color: var(--zone-vellum-border);
+}
+
+.fx-module-banner.is-strategy {
+  --mod-accent: var(--mod-strategy);
+  --mod-accent-soft: var(--mod-strategy-soft);
+  background: var(--zone-ivory-bg);
+  border-color: var(--zone-ivory-border);
+}
+
+.fx-module-banner.is-lab {
+  --mod-accent: var(--mod-lab);
+  --mod-accent-soft: var(--mod-lab-soft);
+  background: var(--zone-blueprint-bg);
+  border-color: var(--zone-blueprint-border);
+}
+
+.fx-module-banner.is-prop {
+  --mod-accent: var(--mod-prop);
+  --mod-accent-soft: var(--mod-prop-soft);
+  background: var(--bg-surface-alt);
+  border-color: var(--mod-prop-border);
+}
+
+.fx-module-banner.is-capital {
+  --mod-accent: var(--mod-capital);
+  --mod-accent-soft: var(--mod-capital-soft);
+  background: var(--zone-sage-bg);
+  border-color: var(--zone-sage-border);
+}
+
+.fx-module-banner.is-vault {
+  --mod-accent: var(--mod-vault);
+  --mod-accent-soft: var(--mod-vault-soft);
+  background: linear-gradient(135deg, var(--bg-surface) 0%, var(--zone-vellum-bg) 100%);
+  border-color: var(--mod-vault-border);
+}
+
+/* Route Suspense Fallback */
+.fx-route-fallback {
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.fx-route-spinner {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2.5px solid var(--border-hairline);
+  border-top-color: var(--accent-primary);
+  animation: fxSpin 0.75s linear infinite;
+}
+
+@keyframes fxSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
