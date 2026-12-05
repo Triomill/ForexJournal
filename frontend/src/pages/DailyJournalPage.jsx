@@ -14,7 +14,6 @@ import {
 import { api } from '../api/client.js';
 import { AGGREGATED_ACCOUNT_MODE, useAccounts } from '../context/AccountContext.jsx';
 import AuthenticatedImage from '../components/AuthenticatedImage.jsx';
-import { NotebookPen } from 'lucide-react';
 import { formatCurrencyAmount } from '../utils/formatters.js';
 
 function splitCsv(val) {

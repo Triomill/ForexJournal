@@ -18,7 +18,6 @@ import BrandLogo from '../components/BrandLogo.jsx';
 import SymbolIcon from '../components/SymbolIcon.jsx';
 import TradeFormModal from '../components/TradeFormModal.jsx';
 import TradeDetailModal from '../components/TradeDetailModal.jsx';
-import { BookOpen } from 'lucide-react';
 import { formatCurrencyAmount } from '../utils/formatters.js';
 
 function getAccountBrandName(account) {
